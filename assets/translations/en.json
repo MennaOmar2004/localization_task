@@ -1,0 +1,10 @@
+{
+  "login_key": "Login",
+  "email_key": "E-mail",
+  "enterEmail_key": "Enter your email",
+  "password_key": "Password",
+  "enterPassword_key": "Enter your password",
+  "forgotPassword_key": "Forgot Password?",
+  "or_key": "or",
+  "loginWithGoogle_key": "Login with Google"
+}

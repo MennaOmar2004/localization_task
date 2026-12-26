@@ -1,0 +1,10 @@
+{
+  "login_key": "تسجيل الدخول",
+  "email_key": "البريد الإلكتروني",
+  "enterEmail_key": "أدخل بريدك الإلكتروني",
+  "password_key": "كلمة المرور",
+  "enterPassword_key": "أدخل كلمة المرور",
+  "forgotPassword_key": "هل نسيت كلمة المرور؟",
+  "or_key": "أو",
+  "loginWithGoogle_key": "تسجيل الدخول باستخدام Google"
+}
